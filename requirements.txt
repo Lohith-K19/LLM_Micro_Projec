@@ -1,0 +1,5 @@
+streamlit
+google-generativeai
+nltk
+PyPDF2
+python-docx
